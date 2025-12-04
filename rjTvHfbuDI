@@ -1,0 +1,8 @@
+```python
+import random
+
+answers = ["Yes", "No", "Maybe", "Ask again later", "Outlook not so good", "Cannot predict now"]
+
+question = input("What is your question? ")
+print(random.choice(answers))
+```
